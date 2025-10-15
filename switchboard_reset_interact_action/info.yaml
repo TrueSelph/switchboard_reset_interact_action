@@ -1,0 +1,21 @@
+package:
+  name: jivas/switchboard_reset_interact_action
+  author: V75 Inc.
+  archetype: SwitchboardResetInteractAction
+  version: 0.1.0
+  meta:
+    title: Switchboard Reset Interact Action
+    description: Allows users to opt-out of their currently selected agent subscription.
+    group: core
+    type: interact_action
+  config:
+    singleton: true
+    order:
+      weight: -15
+      after: jivas/intent_interact_action
+      before: jivas/persona_interact_action
+  dependencies:
+    jivas: ~2.1.0
+    actions:
+      jivas/intent_interact_action: ~0.1.0
+      jivas/persona_interact_action: ~0.1.0
